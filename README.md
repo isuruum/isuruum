@@ -31,7 +31,7 @@
   </a>
 </p>
 <p align="center">
-  <img src="https://cdn-images.tryhackme.com/public-profile/isuruum/badge-dark-6a3128ae8e28.png" alt="isuruum's TryHackMe badge." width="400"></script>
+  <img src="https://cdn-images.tryhackme.com/public-profile/isuruum/badge-dark-6a3128ae8e28.png" alt="isuruum's TryHackMe badge." width="400">
 </p>
 
 <!-- Credly Embed Snippets:
