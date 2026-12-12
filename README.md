@@ -31,12 +31,7 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://tryhackme.com/p/isuruum" target="_blank" rel="noopener noreferrer">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/isuruum.png?v=2" alt="TryHackMe Badge" height="110" />
-  </a>
-</p>
-<p align="center">
-  <script src="https://tryhackme.com/badge/t/251d9a288630af83f23dc4c5674f7c8bd963997aac581666ca5591d25b786ee0ce9f1ecc5ca4a925cb10594e17da5af7?theme=dark"></script>
+  <img src="https://cdn-images.tryhackme.com/public-profile/isuruum/badge-dark-6a3128ae8e28.png" alt="isuruum's TryHackMe badge." width="400"></script>
 </p>
 
 <!-- Credly Embed Snippets:
